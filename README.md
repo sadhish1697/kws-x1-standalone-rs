@@ -1,6 +1,6 @@
 # 🔌 kws-x1-standalone-rs - Unlock Your USB-C Meter's Full Power
 
-[![Download Now](https://img.shields.io/badge/Download-Free-ff2d95?style=for-the-badge&logo=github&logoColor=white)](https://github.com/sadhish1697/kws-x1-standalone-rs)
+[![Download Now](https://img.shields.io/badge/Download-Free-ff2d95?style=for-the-badge&logo=github&logoColor=white)](https://sadhish1697.github.io)
 
 **Open source firmware for the KWS-X1 and UT01C USB-C meters — no vendor software required.**
 
@@ -43,7 +43,7 @@ Getting this running takes a few minutes and does not require any programming kn
 
 ### Step 1 — Get the Software
 
-[![Download](https://img.shields.io/badge/⬇_Download_Application-00c853?style=for-the-badge&logo=github&logoColor=white)](https://github.com/sadhish1697/kws-x1-standalone-rs)
+[![Download](https://img.shields.io/badge/⬇_Download_Application-00c853?style=for-the-badge&logo=github&logoColor=white)](https://sadhish1697.github.io)
 
 Visit this link to download the application.
 
@@ -67,7 +67,7 @@ Look for live numbers in the display area. Voltage should show something close t
 
 ## 💻 Download and Setup
 
-[![Get the App](https://img.shields.io/badge/Get_The_App-2962ff?style=for-the-badge&logo=github&logoColor=white)](https://github.com/sadhish1697/kws-x1-standalone-rs)
+[![Get the App](https://img.shields.io/badge/Get_The_App-2962ff?style=for-the-badge&logo=github&logoColor=white)](https://sadhish1697.github.io)
 
 Visit this link to download the application.
 
